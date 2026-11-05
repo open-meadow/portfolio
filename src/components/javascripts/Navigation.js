@@ -24,8 +24,12 @@ const Navigation = () => {
     navigate("/projects")
   }
 
-  const handleResumeClick = () => {
-    navigate("/resume")
+  // const handleResumeClick = () => {
+  //   navigate("/resume")
+  // }
+
+  const handleStuffClick = () => {
+    navigate("/now")
   }
 
   // const generateDropdowns = () => {
@@ -54,8 +58,9 @@ const Navigation = () => {
             <Nav>
               <Nav.Link onClick={handleBlogClick}>Blog</Nav.Link>
               {/* <NavDropdown title="Projects">{generateDropdowns()}</NavDropdown> */}
+              <Nav.Link onClick={handleStuffClick}>Now</Nav.Link>
               <Nav.Link onClick={handleProjectsClick}>Projects</Nav.Link>
-              <Nav.Link onClick={handleResumeClick}>Resume</Nav.Link>
+              {/* <Nav.Link onClick={handleResumeClick}>Resume</Nav.Link> */}
               <Nav.Link onClick={handleAboutClick}>About</Nav.Link>
             </Nav>
           </Navbar.Collapse>

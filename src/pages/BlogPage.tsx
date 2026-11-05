@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useLocation } from "react-router-dom";
 import Markdown from 'react-markdown';
+import gfm from 'remark-gfm';
 
 import Navigation from "../components/javascripts/Navigation";
 
@@ -28,7 +29,7 @@ export const BlogPage = () => {
                 <h1>{title}</h1>
                 <p>{excerptText}</p>
                 <hr/>
-                <Markdown>{post}</Markdown>
+                <Markdown remarkPlugins={[gfm]}>{post}</Markdown>
             </div>
         </>
     )

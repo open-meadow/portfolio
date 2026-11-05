@@ -3,6 +3,7 @@ import Projects from "./pages/Projects";
 import { BlogListPage } from "./pages/BlogListPage.tsx";
 import { BlogPage } from "./pages/BlogPage.tsx";
 import { AboutPage } from "./pages/AboutPage.tsx";
+import { Now } from "./pages/Now.tsx"
 import "./components/styles/App.scss";
 
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
@@ -21,6 +22,7 @@ function App() {
           <Route path="/blog/:url" element={<BlogPage />}></Route>
           <Route path="/about" element={<AboutPage/>}></Route>
           <Route path="/resume" element={<Resume/>}></Route>
+          <Route path="/now" element={<Now/>}></Route>
         </Routes>
       </Router>
     </div>
