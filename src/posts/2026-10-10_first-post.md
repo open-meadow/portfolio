@@ -67,6 +67,10 @@ The benefit here, there may be people in real life who also have that shared int
 
 Arrrgh...don't...I mean...ignore that....the real reason is to.....**5. discover new content!** Yes! That's the reason![2]
 
+So that's the plan. Write things, put them on this website and tell people on Instagram. We'll see how this goes.
+
+Anyways, happy new year everybody.
+
 Footnotes:
 
 [1] I was not lacking for better terms.

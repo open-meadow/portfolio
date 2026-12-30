@@ -16,11 +16,11 @@ const About = () => {
     This website is under construction. It was originally made back when I did a lot more frontend work with React.
     But I'm much more of a backend person now. So I'm erasing and rewriting a whole bunch of stuff.
     
-    Anyways, my name is Rohan. I live in Bangalore (India). I do backend development work with Python and FastAPI, while also working creating frontends (as and when needed) with React. I've worked a bunch with RAG-based AI systems, as well as working on Agentic AI systems.
+    Anyways, my name is Rohan. I'm a software developer working in Bangalore (India)
 
     You can find my resume [here](/resume.html)
     
-    I like blogs, I like tech and programming. I like Improv comedy, Celtic music, Business/Self-help books, One Piece, Driving (yes, really), and a whole bunch of other things. But for the sake of this website, lets keep things at tech and programming for now.
+    I like blogs, I like tech and programming. I like Improv comedy, Celtic music, Business/Self-help books, One Piece, Driving (yes, really), and a whole bunch of other things. But for the sake of this website, lets keep things at tech and programming for now and see where it goes.
   `
     .split('\n')
     .map(line => line.trim())
